@@ -251,7 +251,8 @@ struct StateUpdateReplayDesc {
 // Version 22: Config's decoder/drafter layouts gained GGUF initializer mappings.
 // Version 23: DeviceInterface gained CUDA VMM/elastic MoE/integrated-GPU hooks, Search gained CommitTokens, and Config layout expanded for DFlash2/embedding.
 // Version 24: Config::Model::Qwen38Graph layout expanded for multi-GPU stage partitioning and active-row decode.
-inline constexpr uint32_t kDeviceInterfaceVersion = 24;
+// Version 25: Config::Model::Decoder::Inputs gained deferred state-update input names.
+inline constexpr uint32_t kDeviceInterfaceVersion = 25;
 
 struct DeviceInterface {
   virtual ~DeviceInterface() {}
